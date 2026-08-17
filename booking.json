@@ -1,0 +1,92 @@
+[
+  {
+    "pnr": "pnr1700736814",
+    "train_no": "2335465789",
+    "passenger": {
+      "passenger_id": 1,
+      "name": "Priya",
+      "age": 19,
+      "gender": "Female",
+      "berth_preference": "Middle"
+    },
+    "travel_date": "2026-07-15",
+    "fare": 40.0
+  },
+  {
+    "pnr": "pnr8780345878",
+    "train_no": "2335465789",
+    "passenger": {
+      "passenger_id": 2,
+      "name": "Priya",
+      "age": 19,
+      "gender": "Female",
+      "berth_preference": "Middle"
+    },
+    "travel_date": "2026-07-15",
+    "fare": 40.0
+  },
+  {
+    "pnr": "pnr2889149473",
+    "train_no": "2335465789",
+    "passenger": {
+      "passenger_id": 3,
+      "name": "Nazma",
+      "age": 19,
+      "gender": null,
+      "berth_preference": "Middle"
+    },
+    "travel_date": "2026-07-15",
+    "fare": 40.0
+  },
+  {
+    "pnr": "pnr1601001004",
+    "train_no": "2335465789",
+    "user": 3,
+    "passenger": {
+      "passenger_id": 4,
+      "name": "Mohit",
+      "age": 25,
+      "gender": "Male",
+      "berth_preference": "Lower"
+    },
+    "seat_no": 4,
+    "booking_date": "2026-07-12",
+    "travel_date": "2026-07-13",
+    "status": "Confirmed",
+    "fare": 40.0
+  },
+  {
+    "pnr": "pnr2071023832",
+    "train_no": "2335465789",
+    "user": 3,
+    "passenger": {
+      "passenger_id": 6,
+      "name": "Mohan",
+      "age": 26,
+      "gender": "Male",
+      "berth_preference": "Lower"
+    },
+    "seat_no": 5,
+    "booking_date": "2026-07-12",
+    "travel_date": "2026-07-13",
+    "status": "Cancelled",
+    "fare": 40.0
+  },
+  {
+    "pnr": "pnr2489377229",
+    "train_no": "2335465789",
+    "user": 4,
+    "passenger": {
+      "passenger_id": 6,
+      "name": "Mohit Kumar",
+      "age": 19,
+      "gender": "Male",
+      "berth_preference": "Lower"
+    },
+    "seat_no": 5,
+    "booking_date": "2026-07-28",
+    "travel_date": "29-07-2026",
+    "status": "Confirmed",
+    "fare": 40.0
+  }
+]

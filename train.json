@@ -1,0 +1,13 @@
+[
+  {
+    "train_no": "2335465789",
+    "train_name": "delhi express",
+    "source": "meerut",
+    "destination": "delhi",
+    "departure_time": "7:40",
+    "arrival_time": "9:20",
+    "total_seats": 1000,
+    "available_seats": 995,
+    "fare": 40.0
+  }
+]

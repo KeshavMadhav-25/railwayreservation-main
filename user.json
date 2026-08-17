@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Priya",
+    "user_id": 2,
+    "age": 19,
+    "gender": "Female",
+    "phone": "7895143373",
+    "email": "priyamavi@123",
+    "password": " priya@12"
+  },
+  {
+    "name": "Mohit Kumar",
+    "user_id": 3,
+    "age": 25,
+    "gender": "Male",
+    "phone": "8935832240",
+    "email": "mohitk@gmail.com",
+    "password": "mohitk12"
+  },
+  {
+    "name": "Mohitk",
+    "user_id": 4,
+    "age": 19,
+    "gender": "Male",
+    "phone": "7846132528",
+    "email": "mohitkk2@gmail.com",
+    "password": "M1o2h3i4t5"
+  }
+]
